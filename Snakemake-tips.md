@@ -39,7 +39,14 @@ metapi sync mag_wf all \
     --outdir ~/hello/projects/oral_mag_backup --split_num 30
 ```
 
-Finally, we got:
+Finally, we got script:
+```
+sync-mag_wf-all_1.sh
+sync-mag_wf-all_2.sh
+sync-mag_wf-all_3.sh
+```
+
+Run it, got:
 ```
 ls -l ~/hello/projects/oral_mag_backup/
 
