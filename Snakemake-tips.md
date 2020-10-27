@@ -15,23 +15,28 @@ Then, the timestamp of all output files of specific task of specific workflow wi
 ## Using metapi sync:
 ```
 cd /path/to/project/name
-metapi sync <workflow> <task> -d . --config ./config.yaml --name <name> --outdir /path/to/project_sync/name --split_num <split_num>
+metapi sync <workflow> <task> \
+    -d . --config ./config.yaml \
+    --name <name> --outdir /path/to/project_sync/name --split_num <split_num>
 ```
 ## For example:
-1. init
+- init
 ```
 cd ~/hello/projects/oral_mag
 metapi init -d . -s samples.tsv -b trimming
 
 # samples.tsv have 90 unique samples
 ```
-2. task
+- task
 ```
 metapi mag_wf all --run
 ```
-3. sync
+- sync
 ```
-metapi sync mag_wf all --config config.yaml --name oral_mag --outdir ~/hello/projects/oral_mag_backup --split_num 30
+metapi sync mag_wf all \
+    --config config.yaml \
+    --name oral_mag \
+    --outdir ~/hello/projects/oral_mag_backup --split_num 30
 ```
 
 Finally, we got:
