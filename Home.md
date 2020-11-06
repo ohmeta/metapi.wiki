@@ -1,4 +1,4 @@
-** metapi wiki**
+**metapi wiki**
 ================
 
 Welcome the the metapi tutorials wiki, which provides software, documentation,
