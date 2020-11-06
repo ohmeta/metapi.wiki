@@ -1,5 +1,5 @@
 ** metapi wiki**
-####################
+================
 
 Welcome the the metapi tutorials wiki, which provides software, documentation,
 and tutorials for methods for reads quality control, metagenome assembly and binning,
